@@ -1,6 +1,6 @@
 import { ArrowRight, BedDouble, CalendarCheck, Sparkles } from 'lucide-react';
 import Reveal from './Reveal';
-import { btnPrimary, container } from '../lib/ui';
+import { asset, btnPrimary, container } from '../lib/ui';
 
 const items = [
   {
@@ -94,7 +94,7 @@ export default function Airbnb({ onEnquire }: AirbnbProps) {
           <div className="relative">
             <div className="overflow-hidden rounded-[2rem] ring-1 ring-white/10 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.7)]">
               <img
-                src="/images/service-airbnb.webp"
+                src={asset('/images/service-airbnb.webp')}
                 alt="Guest-ready Airbnb bedroom with crisp white linen, folded towels and fresh flowers"
                 width={1000}
                 height={750}

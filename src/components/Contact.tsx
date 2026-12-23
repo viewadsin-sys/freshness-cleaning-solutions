@@ -222,7 +222,7 @@ export default function Contact({ requestedService }: { requestedService: Enquir
               <p className="mt-3 leading-relaxed text-white/70">
                 Speak to our team about domestic, commercial or short-term rental cleaning in London.
               </p>
-              <ul className="mt-8 space-y-5">
+              <ul className="mb-8 mt-8 space-y-5">
                 <li className="flex gap-4">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-fresh-300">
                     <Phone className="h-5 w-5" aria-hidden="true" />
@@ -278,7 +278,7 @@ export default function Contact({ requestedService }: { requestedService: Enquir
                   </div>
                 </li>
               </ul>
-              <div className="mt-8 rounded-2xl border border-white/10 bg-white/5 p-5">
+              <div className="mt-auto rounded-2xl border border-white/10 bg-white/5 p-5">
                 <p className="text-sm font-semibold text-white">Service area: London</p>
                 <p className="mt-1 text-sm leading-relaxed text-white/65">
                   We provide domestic, commercial and Airbnb cleaning across London. Send your

@@ -2,7 +2,7 @@ import { ArrowUpRight } from 'lucide-react';
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 import { services } from '../data/site';
-import { container } from '../lib/ui';
+import { asset, container } from '../lib/ui';
 
 type ServicesProps = {
   onEnquire: (service: string) => void;
@@ -34,7 +34,7 @@ export default function Services({ onEnquire }: ServicesProps) {
                 <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-forest-900/5 bg-white shadow-[0_2px_20px_-12px_rgba(10,32,24,0.25)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(10,32,24,0.45)]">
                   <div className="relative aspect-[4/3] overflow-hidden bg-mist">
                     <img
-                      src={service.image}
+                      src={asset(service.image)}
                       alt={service.alt}
                       width={800}
                       height={600}

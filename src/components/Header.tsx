@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, Menu, Phone, X } from 'lucide-react';
 import { navLinks, PHONE_DISPLAY, PHONE_TEL } from '../data/site';
+import { asset } from '../lib/ui';
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -32,7 +33,7 @@ export default function Header() {
       <div className="mx-auto flex h-18 w-full max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:h-20 lg:px-10">
         <a href="#home" aria-label="Freshness Cleaning Solutions – back to top" className="flex shrink-0 items-center">
           <img
-            src="/logo.png"
+            src={asset('/logo.png')}
             alt="Freshness Cleaning Solutions logo"
             className="h-11 w-auto sm:h-12 lg:h-13"
           />

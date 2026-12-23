@@ -19,7 +19,13 @@ npm run build    # type-check and build to dist/
 npm run preview  # preview the production build
 ```
 
-The site uses root-relative asset paths (`/images/...`), so deploy it at a domain root or set `base` in `vite.config.ts` if you host it in a subfolder.
+## Deploy to GitHub Pages
+
+Pushing to `main` runs the workflow in `.github/workflows/deploy.yml`. It builds the site and publishes `dist/` to GitHub Pages.
+
+The demo is published at <https://viewadsin-sys.github.io/freshness-cleaning-solutions/>.
+
+The build uses a relative base (`base: './'` in `vite.config.ts`), and images are loaded through the `asset()` helper in `src/lib/ui.ts`. This lets the site work at a domain root and in a subfolder such as the GitHub Pages project URL.
 
 ## Sections
 
@@ -33,7 +39,7 @@ Header and mobile menu · Hero · About Us · Cleaning Services · Airbnb and sh
 - **Offer:** the existing "25% off your first clean" promotion was left out because it could not be verified as still active.
 - **Enquiry form:** the form validates input in the browser, shows a confirmation state and offers click-to-call and a pre-filled email link. It has no backend and does not send or store data. The page marks it as a demo.
 - **No invented claims:** no staff numbers, awards, qualifications, insurance or certification claims were added.
-- **SEO URLs:** the canonical, Open Graph and structured-data URLs in `index.html` point to `https://freshnesscleaningsolutions.co.uk/`. Update them if the site is deployed on another domain.
+- **SEO URLs:** the canonical, Open Graph and structured-data URLs in `index.html` point to the GitHub Pages demo URL (`https://viewadsin-sys.github.io/freshness-cleaning-solutions/`). Update them to the live domain at launch.
 
 ## Images
 

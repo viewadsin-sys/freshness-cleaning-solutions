@@ -1,6 +1,6 @@
 import { ArrowRight, Building2, CalendarClock, Sparkles } from 'lucide-react';
 import Reveal from './Reveal';
-import { btnGhostLight, btnPrimary, container } from '../lib/ui';
+import { asset, btnGhostLight, btnPrimary, container } from '../lib/ui';
 
 const highlights = [
   { label: 'Professional Cleaning', icon: Sparkles },
@@ -16,7 +16,7 @@ export default function Hero() {
       className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-forest-950 pb-14 pt-28 sm:pb-20 sm:pt-32 lg:min-h-[94vh] lg:pt-36"
     >
       <img
-        src="/images/hero.webp"
+        src={asset('/images/hero.webp')}
         alt="Bright, freshly cleaned modern open-plan living room and kitchen with natural light"
         width={2000}
         height={1125}

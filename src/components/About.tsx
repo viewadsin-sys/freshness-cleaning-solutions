@@ -1,6 +1,6 @@
 import { ArrowRight, Check } from 'lucide-react';
 import Reveal from './Reveal';
-import { btnDark, container } from '../lib/ui';
+import { asset, btnDark, container } from '../lib/ui';
 
 const highlights = [
   'Professional cleaning services',
@@ -24,7 +24,7 @@ export default function About() {
           />
           <div className="relative overflow-hidden rounded-[2rem] shadow-[0_30px_60px_-35px_rgba(10,32,24,0.55)]">
             <img
-              src="/images/about.webp"
+              src={asset('/images/about.webp')}
               alt="Cleaner in a green uniform polishing a white kitchen worktop in a bright modern home"
               width={1000}
               height={750}

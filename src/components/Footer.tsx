@@ -10,7 +10,7 @@ import {
   navLinks,
   services,
 } from '../data/site';
-import { container } from '../lib/ui';
+import { asset, container } from '../lib/ui';
 
 type Policy = 'privacy' | 'terms' | null;
 
@@ -100,14 +100,14 @@ export default function Footer() {
     <footer className="bg-forest-950 text-white/70">
       <div className={`${container} pb-8 pt-16`}>
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-8">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-3">
             <a
               href="#home"
               aria-label="Freshness Cleaning Solutions – back to top"
               className="inline-flex rounded-2xl bg-white px-4 py-3"
             >
               <img
-                src="/logo.png"
+                src={asset('/logo.png')}
                 alt="Freshness Cleaning Solutions logo"
                 width={481}
                 height={269}
@@ -158,7 +158,7 @@ export default function Footer() {
             </ul>
           </nav>
 
-          <div className="lg:col-span-3">
+          <div className="lg:col-span-4">
             <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-fresh-300">
               Contact
             </h3>

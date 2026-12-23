@@ -1,5 +1,8 @@
 export const container = 'mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10';
 
+// Resolve a file from public/ so it loads from the site root or a sub-folder.
+export const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 const btnBase =
   'inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-60';
 
