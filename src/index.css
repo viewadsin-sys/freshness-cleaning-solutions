@@ -1,0 +1,124 @@
+@import '@fontsource-variable/figtree/index.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans:
+    'Figtree Variable', 'Figtree', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Deep forest green */
+  --color-forest-50: #f2f7f4;
+  --color-forest-100: #e3efe7;
+  --color-forest-200: #c5dfce;
+  --color-forest-300: #98c7a9;
+  --color-forest-400: #64a67e;
+  --color-forest-500: #3f8760;
+  --color-forest-600: #2c6b4a;
+  --color-forest-700: #23553c;
+  --color-forest-800: #1c4432;
+  --color-forest-900: #143628;
+  --color-forest-950: #0a2018;
+
+  /* Fresh green */
+  --color-fresh-50: #f4fbe9;
+  --color-fresh-100: #e6f6d2;
+  --color-fresh-200: #cdeea9;
+  --color-fresh-300: #a9e075;
+  --color-fresh-400: #86d14d;
+  --color-fresh-500: #68b830;
+  --color-fresh-600: #4f9622;
+  --color-fresh-700: #3d731e;
+  --color-fresh-800: #325c1d;
+  --color-fresh-900: #2b4e1c;
+
+  /* Neutrals */
+  --color-cream: #f7f9f5;
+  --color-mist: #eef2ec;
+  --color-ink: #14221a;
+
+  --animate-fade-up: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  blockquote {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-fresh-500);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--color-fresh-300);
+    color: var(--color-forest-950);
+  }
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
